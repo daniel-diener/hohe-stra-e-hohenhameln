@@ -228,7 +228,7 @@ export const objekte: Objekt[] = [
     raeume: R_2ZI_SUED,
   }),
   wohnung({
-    we: 3, status: "reserviert", plan: "we-3", geschoss: "UG", zimmer: 3, baeder: 1, wohnflaeche: 89.14,
+    we: 3, status: "verkauft", plan: "we-3", geschoss: "UG", zimmer: 3, baeder: 1, wohnflaeche: 89.14,
     titel: "WE 3 · 3 Zimmer mit Garten",
     freisitz: { art: "Terrasse", flaeche: 9.58, seite: "Süd" }, garten: true, keller: 5.12,
     kurz: "Drei Zimmer mit ca. 38 m² Wohn- und Essbereich, Terrasse und eigenem Garten nach Süden.",
